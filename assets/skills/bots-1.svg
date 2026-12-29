@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345" height="30" viewBox="0 0 345 30" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="12.5" role="img">
+  <title>Android · Linux · Ubuntu</title>
+  <g transform="translate(0 1)">
+    <rect width="116" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M1 12a7 7 0 0 1 14 0ZM5 5 3 2m8 3 2-3M5 9h.3m5.7 0h.3" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="18.5" text-anchor="middle" fill="#234580">Android</text>
+  </g>
+  <g transform="translate(122 1)">
+    <rect width="105" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M1 2h14v12H1ZM4 6l2 2-2 2m4 0h3" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="63" y="18.5" text-anchor="middle" fill="#234580">Linux</text>
+  </g>
+  <g transform="translate(233 1)">
+    <rect width="112" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M8 3a5 5 0 1 0 5 5M2 8H1m10 5 1 1m-1-11 1-1M8 8h.1" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="66" y="18.5" text-anchor="middle" fill="#234580">Ubuntu</text>
+  </g>
+</svg>

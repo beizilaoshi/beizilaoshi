@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345" height="30" viewBox="0 0 345 30" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="12.5" role="img">
+  <title>TypeScript · JavaScript · Python</title>
+  <g transform="translate(0 1)">
+    <rect width="119" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(17 6)"><rect width="16" height="16" rx="4" fill="#3976bd"/><text x="8" y="11.7" text-anchor="middle" font-size="9.5" fill="white">TS</text></g>
+    <text x="70" y="18.5" text-anchor="middle" fill="#163f79">TypeScript</text>
+  </g>
+  <g transform="translate(125 1)">
+    <rect width="119" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(17 6)"><rect width="16" height="16" rx="4" fill="#3976bd"/><text x="8" y="11.7" text-anchor="middle" font-size="9.5" fill="white">JS</text></g>
+    <text x="70" y="18.5" text-anchor="middle" fill="#163f79">JavaScript</text>
+  </g>
+  <g transform="translate(250 1)">
+    <rect width="95" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(17 6)"><path d="M3 8h10V4Q13 1 8 1T3 4v1m5-1h.3M1 7v4q0 2 2 2M13 8H3v4q0 3 5 3t5-3v-1m-5 1h-.3M15 9V5q0-2-2-2" stroke="#3976bd" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="58" y="18.5" text-anchor="middle" fill="#163f79">Python</text>
+  </g>
+</svg>

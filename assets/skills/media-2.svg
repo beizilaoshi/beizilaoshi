@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="30" viewBox="0 0 343 30" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="12.5" role="img">
+  <title>WebAssembly · XMCL · skinview3d</title>
+  <g transform="translate(0 1)">
+    <rect width="131" height="28" rx="8" fill="#ffecca"/>
+    <g transform="translate(14 6)"><rect width="16" height="16" rx="4" fill="#a85a14"/><text x="8" y="11.7" text-anchor="middle" font-size="9.5" fill="white">WA</text></g>
+    <text x="76" y="18.5" text-anchor="middle" fill="#653912">WebAssembly</text>
+  </g>
+  <g transform="translate(137 1)">
+    <rect width="85" height="28" rx="8" fill="#ffecca"/>
+    <g transform="translate(14 6)"><path d="M8 1 1 5v7l7 3 7-3V5ZM1 5l7 3 7-3M8 8v7M4.5 3l7 3.5V13M5 7l7-4" stroke="#a85a14" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="53" y="18.5" text-anchor="middle" fill="#653912">XMCL</text>
+  </g>
+  <g transform="translate(228 1)">
+    <rect width="115" height="28" rx="8" fill="#ffecca"/>
+    <g transform="translate(14 6)"><path d="M8 1 1 5v7l7 3 7-3V5ZM1 5l7 3 7-3M8 8v7" stroke="#a85a14" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="18.5" text-anchor="middle" fill="#653912">skinview3d</text>
+  </g>
+</svg>

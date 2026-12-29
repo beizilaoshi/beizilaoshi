@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="30" viewBox="0 0 344 30" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="12.5" role="img">
+  <title>PRoot · OneBot · NapCat</title>
+  <g transform="translate(0 1)">
+    <rect width="106" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M1 7h14v7H1ZM2 7V3h5l2 2h5v2" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="63" y="18.5" text-anchor="middle" fill="#234580">PRoot</text>
+  </g>
+  <g transform="translate(112 1)">
+    <rect width="113" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M2 5h12v9H2ZM8 5V1M7 1h2M5 9v1m6-1v1" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="67" y="18.5" text-anchor="middle" fill="#234580">OneBot</text>
+  </g>
+  <g transform="translate(231 1)">
+    <rect width="113" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M2 7V2l4 3h4l4-3v5q3 7-6 7T2 7ZM5 9h.1m5.9 0h.1M8 11h.1" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="67" y="18.5" text-anchor="middle" fill="#234580">NapCat</text>
+  </g>
+</svg>

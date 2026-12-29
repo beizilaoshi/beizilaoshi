@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="345" height="30" viewBox="0 0 345 30" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="12.5" role="img">
+  <title>GitHub Actions · Inno Setup · Playwright</title>
+  <g transform="translate(0 1)">
+    <rect width="128" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M1 2h5v5H1ZM10 9h5v5h-5ZM3 7v4h7M9 4l2 2 4-4" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="74" y="18.5" text-anchor="middle" fill="#265631">GitHub Actions</text>
+  </g>
+  <g transform="translate(134 1)">
+    <rect width="102" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M8 1a7 7 0 1 0 .01 0ZM8 6a2 2 0 1 0 .01 0ZM8 4l1-3m-2 14 1-3" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="61" y="18.5" text-anchor="middle" fill="#265631">Inno Setup</text>
+  </g>
+  <g transform="translate(242 1)">
+    <rect width="103" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M8 1a7 7 0 1 0 .01 0ZM6 5v6l5-3Z" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="62" y="18.5" text-anchor="middle" fill="#265631">Playwright</text>
+  </g>
+</svg>
