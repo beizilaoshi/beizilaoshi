@@ -11,9 +11,9 @@
 ## 精选作品
 
 <p align="center">
-  <a href="https://github.com/beizilaoshi/Cupbox"><img src="./assets/projects/cupbox.svg" alt="Cupbox 工具箱" width="32%" /></a>
-  <a href="https://github.com/beizilaoshi/Buildingdreams"><img src="./assets/projects/launcher.svg" alt="筑梦启动器" width="32%" /></a>
-  <a href="https://github.com/beizilaoshi/mengmiao-0.7b"><img src="./assets/projects/mengmiao.svg" alt="梦喵 AI 0.7B" width="32%" /></a>
+  <a href="https://github.com/beizilaoshi/Cupbox"><picture><source media="(min-width: 960px)" srcset="./assets/projects/cupbox-ribbon.svg" /><img src="./assets/projects/cupbox.svg" alt="Cupbox 工具箱" width="32%" /></picture></a>
+  <a href="https://github.com/beizilaoshi/Buildingdreams"><picture><source media="(min-width: 960px)" srcset="./assets/projects/launcher-ribbon.svg" /><img src="./assets/projects/launcher.svg" alt="筑梦启动器" width="32%" /></picture></a>
+  <a href="https://github.com/beizilaoshi/mengmiao-0.7b"><picture><source media="(min-width: 960px)" srcset="./assets/projects/mengmiao-ribbon.svg" /><img src="./assets/projects/mengmiao.svg" alt="梦喵 AI 0.7B" width="32%" /></picture></a>
 </p>
 
 **[Cupbox](https://github.com/beizilaoshi/Cupbox)** &nbsp; · &nbsp; [下载桌面版](https://github.com/beizilaoshi/Cupbox/releases/latest) / [npm](https://www.npmjs.com/package/cupbox)<br/>
@@ -63,26 +63,12 @@ cupbox organize ~/Downloads --mode category --dry-run
 
 ## 技术栈
 
-**语言与脚本**<br/>
-<img src="./assets/skills/languages-1.svg" alt="TypeScript、JavaScript、Python" /> <img src="./assets/skills/languages-2.svg" alt="Java、C#、PowerShell、Shell" />
-
-**桌面与网页**<br/>
-<img src="./assets/skills/desktop-1.svg" alt="Node.js、Electron、.NET Framework" /> <img src="./assets/skills/desktop-2.svg" alt="HTML5、CSS3、Vite、WebGL" />
-
-**模型训练与推理**<br/>
-<img src="./assets/skills/models-1.svg" alt="PyTorch、NumPy、Transformer" /> <img src="./assets/skills/models-2.svg" alt="BPE、SFT、ONNX Runtime" />
-
-**AI 工具与接口**<br/>
-<img src="./assets/skills/tools-1.svg" alt="CLI、MCP、AI Agent、DeepSeek" /> <img src="./assets/skills/tools-2.svg" alt="DAG、WebSocket、Zod" />
-
-**游戏与多媒体**<br/>
-<img src="./assets/skills/media-1.svg" alt="Sharp、FFmpeg、OCR" /> <img src="./assets/skills/media-2.svg" alt="WebAssembly、XMCL、skinview3d" />
-
-**移动端与机器人**<br/>
-<img src="./assets/skills/bots-1.svg" alt="Android、Linux、Ubuntu" /> <img src="./assets/skills/bots-2.svg" alt="PRoot、OneBot、NapCat" />
-
-**测试与发布**<br/>
-<img src="./assets/skills/shipping-1.svg" alt="Git、npm、Vitest、electron-builder" /> <img src="./assets/skills/shipping-2.svg" alt="GitHub Actions、Inno Setup、Playwright" />
+<p align="center">
+  <picture>
+    <source media="(min-width: 1120px)" srcset="./assets/skills/notebook.svg" />
+    <img src="./assets/skills/notebook-compact.svg" alt="语言与脚本 · TypeScript、JavaScript、Python、Java、C#、PowerShell、Shell / 桌面与网页 · Node.js、Electron、.NET Framework、HTML5、CSS3、Vite、WebGL / 模型训练与推理 · PyTorch、NumPy、Transformer、BPE、SFT、ONNX Runtime / AI 工具与接口 · CLI、MCP、AI Agent、DeepSeek、DAG、WebSocket、Zod / 游戏与多媒体 · Sharp、FFmpeg、OCR、WebAssembly、XMCL、skinview3d / 移动端与机器人 · Android、Linux、Ubuntu、PRoot、OneBot、NapCat / 测试与发布 · Git、npm、Vitest、electron-builder、GitHub Actions、Inno Setup、Playwright" />
+  </picture>
+</p>
 
 <details>
 <summary><b>这些技术用在了哪里？</b></summary>
@@ -99,13 +85,13 @@ cupbox organize ~/Downloads --mode category --dry-run
 
 </details>
 
-<img src="./assets/atelier-divider.svg" width="100%" alt="樱花与星轨" />
+<picture><source media="(min-width: 960px)" srcset="./assets/sakura-divider.svg" /><img src="./assets/atelier-divider.svg" width="100%" alt="" /></picture>
 
 ## 筑梦喵
 
 <div align="center">
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/mascot-wave.png" /><source type="image/webp" srcset="./assets/mascot-alive.webp" /><img src="./assets/mascot-alive.gif" width="172" alt="筑梦喵抱着 Cupbox 标志，轻轻眨眼，和你一起等一个新灵感" /></picture>
+<picture><source media="(min-width: 960px)" srcset="./assets/sakura-keyboard.png" /><source media="(prefers-reduced-motion: reduce)" srcset="./assets/mascot-wave.png 3x" /><source type="image/webp" srcset="./assets/mascot-alive.webp 2x" /><source srcset="./assets/mascot-alive.gif 2x" /><img src="./assets/mascot-alive.gif" alt="筑梦喵与她的 Cupbox" /></picture>
 
 **[表情档案与授权](https://github.com/beizilaoshi/mengmiao-sticker-archive)**
 
@@ -117,7 +103,9 @@ cupbox organize ~/Downloads --mode category --dry-run
 
 <details>
 <summary><b>打开筑梦喵的衣橱</b>　六套日常与节日装扮</summary>
-<br/>
+
+<p align="center"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/mascot-wave.png" /><source type="image/webp" srcset="./assets/mascot-alive.webp" /><img src="./assets/mascot-alive.gif" width="132" alt="抱着 Cupbox 标志眨眼的筑梦喵" /></picture></p>
+
 <table>
 <tr>
 <td width="33%" align="center"><img src="./assets/mascot-sakura.png" width="150" alt="春日樱花筑梦喵" /><br/><b>樱花来信</b></td>

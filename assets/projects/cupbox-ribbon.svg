@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="236" viewBox="0 0 360 236" role="img">
+  <title>Cupbox</title>
+  <desc>丝带、樱花与星星装饰的Cupbox书签</desc>
+  <defs>
+    <linearGradient id="satin" x2=".12" y2="1">
+        <stop stop-color="#fff7fc"/><stop offset=".28" stop-color="#ffcbdf"/><stop offset=".63" stop-color="#f695bf"/><stop offset=".88" stop-color="#ffbfdc"/><stop offset="1" stop-color="#e27bae"/>
+      </linearGradient>
+      <linearGradient id="gold" x2=".38" y2="1"><stop stop-color="#fff1b8"/><stop offset=".3" stop-color="#ebb273"/><stop offset=".5" stop-color="#fff6bf"/><stop offset="1" stop-color="#d78d68"/></linearGradient>
+      <radialGradient id="pearl" cx="32%" cy="28%" r="75%"><stop stop-color="white"/><stop offset=".42" stop-color="#fff7fd"/><stop offset=".73" stop-color="#e4d5fc"/><stop offset="1" stop-color="#fff"/></radialGradient>
+      <path id="heart" d="M0 10C-4 6-14 0-10-7Q-6-13 0-6Q6-13 10-7C14 0 4 6 0 10Z" fill="url(#satin)" stroke="white" stroke-width="1.8"/>
+      <path id="sparkle" d="M0-13Q1-1 10 0Q1 1 0 13Q-1 1-10 0Q-1-1 0-13" fill="#fff"/>
+      <g id="charm">
+        <path d="M0-14 4-5 14-4 6 3 9 13 0 8-9 13-6 3-14-4-4-5Z" stroke="#fff9d8" stroke-linejoin="round" stroke-width="2.4" fill="url(#gold)"/>
+        <path d="M0-10 2-3 9-2 3 2 5 8 0 5-5 8-3 2-9-2-2-3Z" fill="#fff1bd"/>
+      </g>
+      <path id="petal" d="M0 0C-10-3-11-19-3-17L0-14 3-17C11-19 10-3 0 0" fill="url(#satin)" stroke="#fffbf9" stroke-width="1.2"/>
+      <g id="flower">
+        <use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+        <circle r="4.7" fill="url(#gold)" stroke="#fff"/>
+      </g>
+      <g id="half" stroke-linejoin="round">
+        <path d="M-1 1Q-12 10-28 10L-24 17-31 23Q-8 23-1 4" fill="url(#satin)" stroke="white" stroke-width="1.5"/>
+        <path d="M1-2C-12-18-27-23-27-12L-31 4C-32 15-13 10 0 3Z" fill="url(#satin)" stroke="white" stroke-width="1.5"/>
+        <path d="M-4 0Q-26-10-28 2Q-30 12-4 2Z" fill="#ce6a9c"/><path d="M-5 1Q-24-3-26 4Q-25 9-5 1" fill="#fa9bc2"/>
+        <path d="M-15-11Q-24-17-24-9" fill="none" stroke="#fff5fa" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <g id="bow"><use href="#half"/><use href="#half" transform="scale(-1 1)"/><circle r="7" fill="url(#pearl)" stroke="url(#gold)" stroke-width="2"/></g>
+    <linearGradient id="paper" x2=".2" y2="1"><stop stop-color="#e3eeff"/><stop offset=".45" stop-color="#96c8ff"/><stop offset=".8" stop-color="#afdffd"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#fff"/><stop offset=".65" stop-color="#fff" stop-opacity=".58"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <pattern id="plaid" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M4 0v26M0 4h26" stroke="#fff" stroke-width="8" stroke-opacity=".19"/>
+      <path d="M18 0v26M0 18h26" stroke="#fff" stroke-width="1" stroke-opacity=".34"/>
+    </pattern>
+    <clipPath id="outline"><rect x="2" y="2" width="356" height="232" rx="25"/></clipPath>
+    <path id="pearls" d="M-8 0Q46 98 128 1M232 1Q314 98 368 0"/>
+    <path id="hem" d="M-10 154Q46 148 109 155T238 156T373 153"/>
+    <path id="spark" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9" fill="#fff"/>
+    <style>
+      @media (prefers-reduced-motion:no-preference) {
+        .twinkle {animation:shine 3.6s ease-in-out infinite}
+        .float {animation:float 5.2s ease-in-out -0s infinite}
+        .petal {animation:fall 7s ease-in-out -1.6s infinite}
+        .chain {animation:sway 4.2s ease-in-out -1s infinite;transform-origin:299px 38px}
+      }
+      @keyframes shine {0%,100%{opacity:.42;transform:scale(.72)}50%{opacity:1;transform:scale(1.2)}}
+      @keyframes float {0%,100%{transform:translateY(2px)}50%{transform:translateY(-3px)}}
+      @keyframes sway {0%,100%{transform:rotate(6deg)}50%{transform:rotate(-6deg)}}
+      @keyframes fall {0%{opacity:0;transform:translate(92px,15px) rotate(0deg)}25%{opacity:1}65%{opacity:1;transform:translate(44px,96px) rotate(110deg)}100%{opacity:0;transform:translate(75px,152px) rotate(240deg)}}
+    </style>
+  </defs>
+  <g clip-path="url(#outline)">
+    <rect width="360" height="236" fill="url(#paper)"/>
+    <rect width="360" height="236" fill="url(#plaid)"/>
+    <ellipse cx="180" cy="87" rx="149" ry="99" fill="url(#light)"/>
+    <use href="#pearls" fill="none" stroke="url(#gold)" stroke-width="1.8"/>
+    <use href="#pearls" fill="none" stroke="url(#pearl)" stroke-width="6.5" stroke-dasharray=".05 9" stroke-linecap="round"/>
+    <g class="chain">
+      <path d="M299 40v46" stroke="#cd975e" stroke-width="1.5"/>
+      <circle cx="299" cy="62" r="4.6" fill="url(#pearl)"/>
+      <use href="#charm" transform="translate(299 89) rotate(12) scale(.95)"/>
+    </g>
+    <use href="#bow" transform="translate(298 42) rotate(13) scale(.99)"/>
+    <use href="#flower" transform="translate(60 45) scale(.9)"/>
+    <use href="#heart" transform="translate(81 104) rotate(-15) scale(.85)"/>
+    <use href="#heart" transform="translate(269 111) rotate(22) scale(.56)"/>
+    <g class="petal"><use href="#petal" transform="scale(.6)"/></g>
+    <g transform="translate(180 84)" fill="none">
+      <circle r="63" fill="#fff" fill-opacity=".38" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray=".3 9.6"/>
+      <circle r="62" stroke="white" stroke-width="5"/>
+      <circle r="60" stroke="url(#gold)" stroke-width="1.5"/>
+      <circle r="56" stroke="#627de5" stroke-width="1" stroke-dasharray="3 5" opacity=".69"/>
+    </g>
+    <ellipse cx="180" cy="134" rx="40" ry="6" fill="#627de5" opacity=".14"/>
+    <g class="float">
+      <g transform="translate(18 12) scale(.9)">
+    <defs>
+      <linearGradient id="ice" x2=".12" y2="1"><stop stop-color="#c8faff"/><stop offset=".42" stop-color="#63c6ff"/><stop offset="1" stop-color="#b5abff"/></linearGradient>
+      <linearGradient id="gem" x2=".3" y2="1"><stop stop-color="#9aeeff"/><stop offset=".52" stop-color="#618bff"/><stop offset="1" stop-color="#d69cff"/></linearGradient>
+    </defs>
+    <g stroke-linejoin="round" stroke-width="1.5">
+      <path d="M131 50l49-28 49 28v28l-24 14V64l-25-14-25 14v29l25 14 25-15 24 14-49 28-49-28Z" fill="url(#gem)" stroke="#e4faff"/>
+      <path d="M131 50l49-28 49 28-24 14-25-14-25 14Z" fill="url(#ice)" stroke="#d2ffff"/>
+      <path d="M229 50v28l-24 14V64Z" stroke="#ddfcff" fill="#adeaff"/>
+      <path d="M155 64l25-14v15l-13 8v13l-12 7Z" stroke="#89ccff" fill="#4560dc"/>
+      <path d="M180 50l25 14v28l-12-7V73l-13-8Z" stroke="#7fa6fe" fill="#2343ac"/>
+      <path d="M155 93l12-7 13 7 13-8 12 7-25 15Z" fill="#8882f6" stroke="#cccbff"/>
+      <path d="M180 107l25-15 24 14-49 28Z" stroke="#edd4ff" fill="#c4adff"/>
+      <path d="M205 92l24-14-12 21Z" fill="#aacbff" opacity=".28"/>
+    </g>
+    <use href="#spark" x="155" y="64"/><use href="#spark" x="229" y="106"/>
+      </g>
+    </g>
+    <g transform="translate(29 93) scale(0.54)"><use href="#sparkle" class="twinkle" style="animation-delay:-0.00s"/></g>
+    <g transform="translate(73 46) scale(0.43)"><use href="#sparkle" class="twinkle" style="animation-delay:-0.55s"/></g>
+    <g transform="translate(103 128) scale(0.6)"><use href="#sparkle" class="twinkle" style="animation-delay:-1.10s"/></g>
+    <g transform="translate(48 140) scale(0.46)"><use href="#sparkle" class="twinkle" style="animation-delay:-1.65s"/></g>
+    <g transform="translate(244 52) scale(0.53)"><use href="#sparkle" class="twinkle" style="animation-delay:-2.20s"/></g>
+    <g transform="translate(298 127) scale(0.53)"><use href="#sparkle" class="twinkle" style="animation-delay:-2.75s"/></g>
+    <g transform="translate(329 84) scale(0.59)"><use href="#sparkle" class="twinkle" style="animation-delay:-0.30s"/></g>
+    <g transform="translate(271 101) scale(0.32)"><use href="#sparkle" class="twinkle" style="animation-delay:-0.85s"/></g>
+    <path d="M-5 154Q46 148 109 155T238 156T373 153V240H-5Z" fill="#fffbfd"/>
+    <use href="#hem" stroke="#fffbfd" stroke-dasharray=".1 14" stroke-width="16" stroke-linecap="round" fill="none"/>
+    <use href="#hem" stroke="#627de5" stroke-dasharray="2 6" stroke-width="1.4" opacity=".68" fill="none"/>
+    <use href="#flower" transform="translate(42 157) rotate(-10) scale(1.04)"/>
+    <use href="#flower" transform="translate(66 166) rotate(29) scale(.53)"/>
+    <use href="#flower" transform="translate(312 155) rotate(34) scale(.8)"/>
+    <use href="#charm" transform="translate(74 189) rotate(-12) scale(.54)"/>
+    <use href="#charm" transform="translate(286 189) rotate(12) scale(.54)"/>
+    <g text-anchor="middle" fill="#334d99" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+      <text x="180" y="196" font-size="29" font-weight="700">Cupbox</text>
+      <text x="180" y="218" font-size="12.5" letter-spacing="2" font-weight="600">DESKTOP  ·  CLI  ·  MCP</text>
+    </g>
+    <path d="M314 212l15-15m-13 0h13v13" stroke="#334d99" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  </g>
+  <rect x="2" y="2" width="356" height="232" rx="25" stroke="#fffcfa" stroke-width="3" fill="none"/>
+  <rect x="1" y="1" width="358" height="234" rx="26" stroke="#96c8ff" stroke-width="1.6" fill="none"/>
+</svg>

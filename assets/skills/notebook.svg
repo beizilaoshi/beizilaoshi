@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="399" viewBox="0 0 900 399" font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" font-weight="bold" font-size="12.5" role="img">
+  <title>杯艺萱的技术栈</title>
+  <desc>语言与脚本 · TypeScript · JavaScript · Python · Java · C# · PowerShell · Shell / 桌面与网页 · Node.js · Electron · .NET Framework · HTML5 · CSS3 · Vite · WebGL / 模型训练与推理 · PyTorch · NumPy · Transformer · BPE · SFT · ONNX Runtime / AI 工具与接口 · CLI · MCP · AI Agent · DeepSeek · DAG · WebSocket · Zod / 游戏与多媒体 · Sharp · FFmpeg · OCR · WebAssembly · XMCL · skinview3d / 移动端与机器人 · Android · Linux · Ubuntu · PRoot · OneBot · NapCat / 测试与发布 · Git · npm · Vitest · electron-builder · GitHub Actions · Inno Setup · Playwright</desc>
+  <defs>
+    <linearGradient id="cover" x2="1" y2=".2"><stop stop-color="#ffbbd6"/><stop offset=".46" stop-color="#ffe2ef"/><stop offset="1" stop-color="#cebfff"/></linearGradient>
+    <linearGradient id="wire" x2="0" y2="1"><stop stop-color="#d37ba0"/><stop offset=".28" stop-color="#fff"/><stop offset=".55" stop-color="#f8a3c8"/><stop offset="1" stop-color="#ae618a"/></linearGradient>
+    <pattern id="check" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><path d="M6 0v22M0 6h22" stroke="#fff" stroke-width="6" stroke-opacity=".35"/></pattern>
+    <g id="ring">
+      <circle r="6.8" cx="24" fill="#b06b99" stroke="#fff" stroke-width="2"/>
+      <rect x=".5" y="-4" width="27" height="9" rx="4.5" fill="url(#wire)" stroke="#c779a3" stroke-width=".7"/>
+    </g>
+    <g id="blossom">
+      <path d="M0-5C-9-16-16-4-7 1C-20 5-6 19 0 7C6 19 20 5 7 1C16-4 9-16 0-5" fill="#ffafcd" stroke="#fff" stroke-width="1.5"/>
+      <circle r="3.5" fill="#ffdc99" stroke="#fff" stroke-width="1.5"/>
+    </g>
+    <path id="star" d="M0-9Q1-1 8 0Q1 1 0 9Q-1 1-8 0Q-1-1 0-9" fill="#fff"/>
+    <g id="lace">
+      <path d="M0 0Q-15 5-36 19L-26 20-27 28Q-16 14 0 5M0 0Q15 5 36 19L26 20 27 28Q16 14 0 5" fill="#ec85ae" stroke="#fff" stroke-linejoin="round"/>
+      <path d="M0-1Q-28-20-28-8L-31 4Q-33 15-2 3L2 3Q33 15 31 4L28-8Q28-20 0-1" fill="url(#wire)" stroke="#fff" stroke-width="1.5"/>
+      <circle r="6" fill="#fffdf9" stroke="#eeb472" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect x="8" y="2" width="891" height="395" rx="21" fill="url(#cover)"/>
+  <rect x="8" y="2" width="891" height="395" rx="21" fill="url(#check)"/>
+  <rect x="17" y="10" width="873" height="379" rx="18" fill="none" stroke="#fff" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <rect x="17" y="32" width="862" height="342" rx="14" fill="#c781a5" opacity=".34"/>
+  <rect x="17" y="28" width="862" height="342" rx="14" fill="#fff9fc" stroke="white" stroke-width="2"/>
+  <path d="M164 37V360" stroke="#f5d4e6" stroke-width="1.4"/>
+  <path d="M300 10Q378 42 450 16Q522 42 600 10" fill="none" stroke-linecap="round" stroke="#fff" stroke-width="4.8" stroke-dasharray=".1 8"/>
+  <use href="#lace" x="450" y="16"/>
+  <use href="#star" x="299" y="11"/><use href="#star" x="601" y="11"/>
+  <use href="#blossom" transform="translate(50 25) rotate(-8) scale(1.34)"/>
+  <use href="#blossom" transform="translate(71 21) rotate(27) scale(.7)"/>
+  <use href="#blossom" transform="translate(852 22) rotate(-32) scale(1.28)"/>
+  <use href="#blossom" transform="translate(828 22) rotate(23) scale(.73)"/>
+  <g transform="translate(0 61)">
+    <use href="#ring"/>
+    <text x="105" y="5.5" text-anchor="middle" font-size="15" fill="#55365c">语言与脚本</text>
+    <g transform="translate(170 -15)">
+  <g transform="translate(0 1)">
+    <rect width="119" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(17 6)"><rect width="16" height="16" rx="4" fill="#3976bd"/><text x="8" y="11.7" text-anchor="middle" font-size="9.5" fill="white">TS</text></g>
+    <text x="70" y="18.5" text-anchor="middle" fill="#163f79">TypeScript</text>
+  </g>
+  <g transform="translate(125 1)">
+    <rect width="119" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(17 6)"><rect width="16" height="16" rx="4" fill="#3976bd"/><text x="8" y="11.7" text-anchor="middle" font-size="9.5" fill="white">JS</text></g>
+    <text x="70" y="18.5" text-anchor="middle" fill="#163f79">JavaScript</text>
+  </g>
+  <g transform="translate(250 1)">
+    <rect width="95" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(17 6)"><path d="M3 8h10V4Q13 1 8 1T3 4v1m5-1h.3M1 7v4q0 2 2 2M13 8H3v4q0 3 5 3t5-3v-1m-5 1h-.3M15 9V5q0-2-2-2" stroke="#3976bd" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="58" y="18.5" text-anchor="middle" fill="#163f79">Python</text>
+  </g>
+    </g>
+    <g transform="translate(522 -15)">
+  <g transform="translate(0 1)">
+    <rect width="75" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(13 6)"><path d="M2 7h10v3q0 3-5 3t-5-3ZM12 8h1a2 2 0 0 1 0 4h-1M5 5C3 3 8 3 6 1M9 5c-2-2 3-2 1-4M2 15h11" stroke="#3976bd" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="48" y="18.5" text-anchor="middle" fill="#163f79">Java</text>
+  </g>
+  <g transform="translate(81 1)">
+    <rect width="61" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(13 6)"><path d="M6 2 4 14M12 2l-2 12M2 6h13M1 10h13" stroke="#3976bd" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="41" y="18.5" text-anchor="middle" fill="#163f79">C#</text>
+  </g>
+  <g transform="translate(148 1)">
+    <rect width="114" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(13 6)"><path d="M1 2h14v12H1ZM4 6l2 2-2 2m4 0h3" stroke="#3976bd" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="67" y="18.5" text-anchor="middle" fill="#163f79">PowerShell</text>
+  </g>
+  <g transform="translate(268 1)">
+    <rect width="76" height="28" rx="8" fill="#dceaff"/>
+    <g transform="translate(13 6)"><path d="M2 4l4 4-4 4m6 0h6" stroke="#3976bd" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="48" y="18.5" text-anchor="middle" fill="#163f79">Shell</text>
+  </g>
+    </g>
+    <path d="M46 23H868" stroke="#edcee2" stroke-dasharray="2 5"/>
+  </g>
+  <g transform="translate(0 108)">
+    <use href="#ring"/>
+    <text x="105" y="5.5" text-anchor="middle" font-size="15" fill="#55365c">桌面与网页</text>
+    <g transform="translate(170 -15)">
+  <g transform="translate(0 1)">
+    <rect width="90" height="28" rx="8" fill="#e8e2ff"/>
+    <g transform="translate(13 6)"><path d="M8 1l6 3.5v7L8 15l-6-3.5v-7ZM5.5 10V6l5 4V6" stroke="#7452bf" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="55" y="18.5" text-anchor="middle" fill="#412d7a">Node.js</text>
+  </g>
+  <g transform="translate(96 1)">
+    <rect width="94" height="28" rx="8" fill="#e8e2ff"/>
+    <g transform="translate(13 6)"><path d="M8 1C3 1 3 15 8 15S13 1 8 1ZM2 5C0 9 12 15 14 11S4 1 2 5ZM2 11C4 15 16 9 14 5S0 7 2 11Z" stroke="#7452bf" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="57" y="18.5" text-anchor="middle" fill="#412d7a">Electron</text>
+  </g>
+  <g transform="translate(196 1)">
+    <rect width="147" height="28" rx="8" fill="#e8e2ff"/>
+    <g transform="translate(13 6)"><path d="M1 2h6v5H1Zm8 0h6v5H9ZM1 9h6v5H1Zm8 0h6v5H9Z" stroke="#7452bf" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="84" y="18.5" text-anchor="middle" fill="#412d7a">.NET Framework</text>
+  </g>
+    </g>
+    <g transform="translate(522 -15)">
+  <g transform="translate(0 1)">
+    <rect width="90" height="28" rx="8" fill="#e8e2ff"/>
+    <g transform="translate(13 6)"><path d="M2 1h12l-1 12-5 2-5-2ZM10.5 4h-5L6 7h4l-.3 3-1.7.7-1.7-.7" stroke="#7452bf" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="55" y="18.5" text-anchor="middle" fill="#412d7a">HTML5</text>
+  </g>
+  <g transform="translate(96 1)">
+    <rect width="79" height="28" rx="8" fill="#e8e2ff"/>
+    <g transform="translate(13 6)"><path d="M2 1h12l-1 12-5 2-5-2ZM5.5 4h5L10 10l-2 .7-1.7-.7M7 7h3" stroke="#7452bf" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="50" y="18.5" text-anchor="middle" fill="#412d7a">CSS3</text>
+  </g>
+  <g transform="translate(181 1)">
+    <rect width="69" height="28" rx="8" fill="#e8e2ff"/>
+    <g transform="translate(13 6)"><path d="M9 1 2 9h5l-1 6 8-10H9Z" stroke="#7452bf" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="45" y="18.5" text-anchor="middle" fill="#412d7a">Vite</text>
+  </g>
+  <g transform="translate(256 1)">
+    <rect width="88" height="28" rx="8" fill="#e8e2ff"/>
+    <g transform="translate(13 6)"><path d="M8 1 1 14h14Zm0 0v8l-7 5m7-5 7 5" stroke="#7452bf" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="54" y="18.5" text-anchor="middle" fill="#412d7a">WebGL</text>
+  </g>
+    </g>
+    <path d="M46 23H868" stroke="#edcee2" stroke-dasharray="2 5"/>
+  </g>
+  <g transform="translate(0 155)">
+    <use href="#ring"/>
+    <text x="105" y="5.5" text-anchor="middle" font-size="15" fill="#55365c">模型训练与推理</text>
+    <g transform="translate(170 -15)">
+  <g transform="translate(0 1)">
+    <rect width="106" height="28" rx="8" fill="#ffe5f0"/>
+    <g transform="translate(18 6)"><path d="M8 1 3 6a6 6 0 1 0 10-1M11 3h.3" stroke="#b5457d" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="63" y="18.5" text-anchor="middle" fill="#792b53">PyTorch</text>
+  </g>
+  <g transform="translate(112 1)">
+    <rect width="99" height="28" rx="8" fill="#ffe5f0"/>
+    <g transform="translate(18 6)"><path d="M8 1 1 5v7l7 3 7-3V5ZM1 5l7 3 7-3M8 8v7M4.5 3l7 3.5V13M5 7l7-4" stroke="#b5457d" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="60" y="18.5" text-anchor="middle" fill="#792b53">NumPy</text>
+  </g>
+  <g transform="translate(217 1)">
+    <rect width="127" height="28" rx="8" fill="#ffe5f0"/>
+    <g transform="translate(18 6)"><path d="M1 2 8 5l7-3M1 8l7-3 7 3m-14 6 7-3 7 3M1 8l7 3 7-3M1 1v2m0 4v2m0 4v2M8 4v2m0 4v2m7-11v2m0 4v2m0 4v2" stroke="#b5457d" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="74" y="18.5" text-anchor="middle" fill="#792b53">Transformer</text>
+  </g>
+    </g>
+    <g transform="translate(522 -15)">
+  <g transform="translate(0 1)">
+    <rect width="90" height="28" rx="8" fill="#ffe5f0"/>
+    <g transform="translate(22 6)"><path d="M1 4h6m-3 0v8M9 7h6m-3 0v5m-4-9v10" stroke="#b5457d" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="55" y="18.5" text-anchor="middle" fill="#792b53">BPE</text>
+  </g>
+  <g transform="translate(96 1)">
+    <rect width="90" height="28" rx="8" fill="#ffe5f0"/>
+    <g transform="translate(22 6)"><path d="M1 4h3m4 0h7M1 12h7m4 0h3M6 2a2 2 0 1 0 .01 0ZM10 10a2 2 0 1 0 .01 0Z" stroke="#b5457d" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="55" y="18.5" text-anchor="middle" fill="#792b53">SFT</text>
+  </g>
+  <g transform="translate(192 1)">
+    <rect width="152" height="28" rx="8" fill="#ffe5f0"/>
+    <g transform="translate(22 6)"><path d="M8 1C3 1 3 15 8 15S13 1 8 1ZM2 5C0 9 12 15 14 11S4 1 2 5ZM2 11C4 15 16 9 14 5S0 7 2 11Z" stroke="#b5457d" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="86" y="18.5" text-anchor="middle" fill="#792b53">ONNX Runtime</text>
+  </g>
+    </g>
+    <path d="M46 23H868" stroke="#edcee2" stroke-dasharray="2 5"/>
+  </g>
+  <g transform="translate(0 202)">
+    <use href="#ring"/>
+    <text x="105" y="5.5" text-anchor="middle" font-size="15" fill="#55365c">AI 工具与接口</text>
+    <g transform="translate(170 -15)">
+  <g transform="translate(0 1)">
+    <rect width="63" height="28" rx="8" fill="#d3f5f1"/>
+    <g transform="translate(11 6)"><path d="M1 2h14v12H1ZM4 6l2 2-2 2m4 0h3" stroke="#158377" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="42" y="18.5" text-anchor="middle" fill="#0b504f">CLI</text>
+  </g>
+  <g transform="translate(69 1)">
+    <rect width="70" height="28" rx="8" fill="#d3f5f1"/>
+    <g transform="translate(11 6)"><path d="M6 6l3-3a3 3 0 1 1 4 4l-3 3M6 6 3 9a3 3 0 1 0 4 4l3-3M5 11l6-6" stroke="#158377" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="45" y="18.5" text-anchor="middle" fill="#0b504f">MCP</text>
+  </g>
+  <g transform="translate(145 1)">
+    <rect width="92" height="28" rx="8" fill="#d3f5f1"/>
+    <g transform="translate(11 6)"><path d="M2 5h12v9H2ZM8 5V1M7 1h2M5 9v1m6-1v1" stroke="#158377" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="56" y="18.5" text-anchor="middle" fill="#0b504f">AI Agent</text>
+  </g>
+  <g transform="translate(243 1)">
+    <rect width="101" height="28" rx="8" fill="#d3f5f1"/>
+    <g transform="translate(11 6)"><path d="M1 6q5 4 10 1l1-5 3 2-1 5q-2 5-8 4Q1 12 1 6ZM4 9h.1" stroke="#158377" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="61" y="18.5" text-anchor="middle" fill="#0b504f">DeepSeek</text>
+  </g>
+    </g>
+    <g transform="translate(522 -15)">
+  <g transform="translate(0 1)">
+    <rect width="99" height="28" rx="8" fill="#d3f5f1"/>
+    <g transform="translate(26 6)"><path d="M1 6h4v4H1ZM11 1h4v4h-4Zm0 10h4v4h-4ZM5 8h3V3h3M8 8v5h3" stroke="#158377" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="60" y="18.5" text-anchor="middle" fill="#0b504f">DAG</text>
+  </g>
+  <g transform="translate(105 1)">
+    <rect width="138" height="28" rx="8" fill="#d3f5f1"/>
+    <g transform="translate(26 6)"><path d="M5 2v4m6-4v4M3 6h10v1a5 5 0 0 1-10 0ZM8 12v3" stroke="#158377" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="79" y="18.5" text-anchor="middle" fill="#0b504f">WebSocket</text>
+  </g>
+  <g transform="translate(249 1)">
+    <rect width="95" height="28" rx="8" fill="#d3f5f1"/>
+    <g transform="translate(26 6)"><path d="M8 1 2 3v5q0 4 6 7 6-3 6-7V3ZM5 8l2 2 4-4" stroke="#158377" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="58" y="18.5" text-anchor="middle" fill="#0b504f">Zod</text>
+  </g>
+    </g>
+    <path d="M46 23H868" stroke="#edcee2" stroke-dasharray="2 5"/>
+  </g>
+  <g transform="translate(0 249)">
+    <use href="#ring"/>
+    <text x="105" y="5.5" text-anchor="middle" font-size="15" fill="#55365c">游戏与多媒体</text>
+    <g transform="translate(170 -15)">
+  <g transform="translate(0 1)">
+    <rect width="108" height="28" rx="8" fill="#ffecca"/>
+    <g transform="translate(27 6)"><path d="M4 1v11h11M1 4h11v11M7 9l2-2" stroke="#a85a14" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="64" y="18.5" text-anchor="middle" fill="#653912">Sharp</text>
+  </g>
+  <g transform="translate(114 1)">
+    <rect width="124" height="28" rx="8" fill="#ffecca"/>
+    <g transform="translate(27 6)"><path d="M1 2h14v12H1ZM4 2v12m8-12v12M1 6h3M1 10h3m8 0h3m-3-4h3" stroke="#a85a14" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="72" y="18.5" text-anchor="middle" fill="#653912">FFmpeg</text>
+  </g>
+  <g transform="translate(244 1)">
+    <rect width="101" height="28" rx="8" fill="#ffecca"/>
+    <g transform="translate(27 6)"><path d="M1 5V2h4m6 0h4v3m0 6v3h-4m-6 0H1v-3M5 5h6M8 5v6M1 8h14" stroke="#a85a14" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="61" y="18.5" text-anchor="middle" fill="#653912">OCR</text>
+  </g>
+    </g>
+    <g transform="translate(522 -15)">
+  <g transform="translate(0 1)">
+    <rect width="131" height="28" rx="8" fill="#ffecca"/>
+    <g transform="translate(14 6)"><rect width="16" height="16" rx="4" fill="#a85a14"/><text x="8" y="11.7" text-anchor="middle" font-size="9.5" fill="white">WA</text></g>
+    <text x="76" y="18.5" text-anchor="middle" fill="#653912">WebAssembly</text>
+  </g>
+  <g transform="translate(137 1)">
+    <rect width="85" height="28" rx="8" fill="#ffecca"/>
+    <g transform="translate(14 6)"><path d="M8 1 1 5v7l7 3 7-3V5ZM1 5l7 3 7-3M8 8v7M4.5 3l7 3.5V13M5 7l7-4" stroke="#a85a14" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="53" y="18.5" text-anchor="middle" fill="#653912">XMCL</text>
+  </g>
+  <g transform="translate(228 1)">
+    <rect width="115" height="28" rx="8" fill="#ffecca"/>
+    <g transform="translate(14 6)"><path d="M8 1 1 5v7l7 3 7-3V5ZM1 5l7 3 7-3M8 8v7" stroke="#a85a14" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="18.5" text-anchor="middle" fill="#653912">skinview3d</text>
+  </g>
+    </g>
+    <path d="M46 23H868" stroke="#edcee2" stroke-dasharray="2 5"/>
+  </g>
+  <g transform="translate(0 296)">
+    <use href="#ring"/>
+    <text x="105" y="5.5" text-anchor="middle" font-size="15" fill="#55365c">移动端与机器人</text>
+    <g transform="translate(170 -15)">
+  <g transform="translate(0 1)">
+    <rect width="116" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M1 12a7 7 0 0 1 14 0ZM5 5 3 2m8 3 2-3M5 9h.3m5.7 0h.3" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="68" y="18.5" text-anchor="middle" fill="#234580">Android</text>
+  </g>
+  <g transform="translate(122 1)">
+    <rect width="105" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M1 2h14v12H1ZM4 6l2 2-2 2m4 0h3" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="63" y="18.5" text-anchor="middle" fill="#234580">Linux</text>
+  </g>
+  <g transform="translate(233 1)">
+    <rect width="112" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M8 3a5 5 0 1 0 5 5M2 8H1m10 5 1 1m-1-11 1-1M8 8h.1" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="66" y="18.5" text-anchor="middle" fill="#234580">Ubuntu</text>
+  </g>
+    </g>
+    <g transform="translate(522 -15)">
+  <g transform="translate(0 1)">
+    <rect width="106" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M1 7h14v7H1ZM2 7V3h5l2 2h5v2" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="63" y="18.5" text-anchor="middle" fill="#234580">PRoot</text>
+  </g>
+  <g transform="translate(112 1)">
+    <rect width="113" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M2 5h12v9H2ZM8 5V1M7 1h2M5 9v1m6-1v1" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="67" y="18.5" text-anchor="middle" fill="#234580">OneBot</text>
+  </g>
+  <g transform="translate(231 1)">
+    <rect width="113" height="28" rx="8" fill="#dfedff"/>
+    <g transform="translate(25 6)"><path d="M2 7V2l4 3h4l4-3v5q3 7-6 7T2 7ZM5 9h.1m5.9 0h.1M8 11h.1" stroke="#3a6cbe" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="67" y="18.5" text-anchor="middle" fill="#234580">NapCat</text>
+  </g>
+    </g>
+    <path d="M46 23H868" stroke="#edcee2" stroke-dasharray="2 5"/>
+  </g>
+  <g transform="translate(0 343)">
+    <use href="#ring"/>
+    <text x="105" y="5.5" text-anchor="middle" font-size="15" fill="#55365c">测试与发布</text>
+    <g transform="translate(170 -15)">
+  <g transform="translate(0 1)">
+    <rect width="56" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M1 8 8 1l7 7-7 7ZM5 4l6 6M8 7v4m-1-4h2m1 3h2" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="38" y="18.5" text-anchor="middle" fill="#265631">Git</text>
+  </g>
+  <g transform="translate(62 1)">
+    <rect width="64" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M1 4h14v7h-4v2H7v-2H1ZM4 10V7h2v3m3 0V7h3v3" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="42" y="18.5" text-anchor="middle" fill="#265631">npm</text>
+  </g>
+  <g transform="translate(132 1)">
+    <rect width="74" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M1 8l6 6 8-9M8 1 5 6h3l-1 3 4-5H8Z" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="47" y="18.5" text-anchor="middle" fill="#265631">Vitest</text>
+  </g>
+  <g transform="translate(212 1)">
+    <rect width="133" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M8 1 1 5v7l7 3 7-3V5ZM1 5l7 3 7-3M8 8v7" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="77" y="18.5" text-anchor="middle" fill="#265631">electron-builder</text>
+  </g>
+    </g>
+    <g transform="translate(522 -15)">
+  <g transform="translate(0 1)">
+    <rect width="128" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M1 2h5v5H1ZM10 9h5v5h-5ZM3 7v4h7M9 4l2 2 4-4" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="74" y="18.5" text-anchor="middle" fill="#265631">GitHub Actions</text>
+  </g>
+  <g transform="translate(134 1)">
+    <rect width="102" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M8 1a7 7 0 1 0 .01 0ZM8 6a2 2 0 1 0 .01 0ZM8 4l1-3m-2 14 1-3" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="61" y="18.5" text-anchor="middle" fill="#265631">Inno Setup</text>
+  </g>
+  <g transform="translate(242 1)">
+    <rect width="103" height="28" rx="8" fill="#e4f5de"/>
+    <g transform="translate(9 6)"><path d="M8 1a7 7 0 1 0 .01 0ZM6 5v6l5-3Z" stroke="#47804a" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g>
+    <text x="62" y="18.5" text-anchor="middle" fill="#265631">Playwright</text>
+  </g>
+    </g>
+
+  </g>
+  <g transform="translate(452 383)">
+    <use href="#star" x="-26"/><use href="#star" x="26"/>
+    <path d="M0 7C-20-4-6-13 0-5C6-13 20-4 0 7Z" fill="#ec87af" stroke="white" stroke-width="1.8"/>
+  </g>
+</svg>
